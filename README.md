@@ -18,11 +18,14 @@ Plugin VST3 para voces, gratis y de código abierto, hecho para FL Studio en Win
 
 El plugin pesa 0.7 MB y le reporta 0 de latencia al DAW. El Tune funciona con una sola voz a la vez.
 
-## Instalar
+## Descargar e instalar
 
-1. Cierra FL Studio.
-2. Copia la carpeta `K7da Effect.vst3` a `C:\Program Files\Common Files\VST3`, o usa el instalador.
-3. En FL Studio: Options > Manage plugins > Find installed plugins.
+- **[Descargar el instalador](https://github.com/korenoficial506-blip/K7daEffect/raw/main/descargas/Instalar-K7da-Effect.exe)**: cierra FL Studio, doble clic y acepta el permiso de Windows. El mismo archivo actualiza y desinstala.
+- **[Descargar el zip](https://github.com/korenoficial506-blip/K7daEffect/raw/main/descargas/K7da-Effect.zip)**: copia la carpeta `K7da Effect.vst3` a `C:\Program Files\Common Files\VST3`.
+
+Después, en FL Studio: Options > Manage plugins > Find installed plugins.
+
+El instalador no tiene firma digital, así que Windows puede mostrar "Windows protegió su PC". Se continúa con Más información > Ejecutar de todas formas.
 
 ## Compilar
 
